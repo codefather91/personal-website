@@ -1,15 +1,17 @@
 # Kanav — Personal Website
 
-A static, multi-page personal website starter built around the approved **Modern Connoisseur** visual identity.
+A static, multi-page personal website using an editorial layout and a warm, blue-toned palette.
 
-## Design system
-- Signature Blue `#3970B4`
-- Ink `#1E2A3A`
-- Ivory `#F7F4EE`
-- Linen `#E6DFD5`
-- Stone `#B3ABA1`
-- Sage `#6F7F68`
-- Espresso `#4A342A`
+## Color palette
+
+Light mode uses softened sand and blue tints for large surfaces so the photo remains the strongest color. Copper and blue-grey stay as accents.
+- Ink Black `#0C121A`
+- Copper `#AF7546`
+- Ink Black 2 `#010710`
+- Powder Blue `#9FC3E9`
+- Blue Grey `#6C95C7`
+- Shadow Grey `#2F272E`
+- Desert Sand `#D8BFAB`
 - Typography: Cormorant Garamond + Inter
 
 ## Structure

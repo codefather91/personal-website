@@ -1,20 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About · Kanav</title>
 <meta name="description" content="I’m interested in how things work, how they can work better, and what happens when you follow an idea far enough.">
-<meta name="theme-color" content="#F7F4EE">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#010710">
+<script>try{const theme=localStorage.getItem("kanav-theme")==="light"?"light":"dark";document.documentElement.dataset.theme=theme;document.querySelector("meta[name=theme-color]").content=theme==="dark"?"#010710":"#F4EFEA"}catch{document.documentElement.dataset.theme="dark"}</script>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
-<script defer src="/assets/site.js"></script>
+<link rel="stylesheet" href="../assets/site.css">
+<script defer src="../assets/site.js"></script>
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="shell nav-wrap">
 <a class="wordmark" href="/">Kanav<span>.</span></a>
 <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
 <nav class="nav" aria-label="Primary navigation"><a href="/" >Home</a><a href="/about/" aria-current="page">About</a><a href="/work/" >Work</a><a href="/life/" >Life</a><a href="/writing/" >Writing</a><a href="/resume/" >Resume</a><a href="/contact/" >Contact</a></nav>
+<button class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true"><span class="theme-icon" aria-hidden="true">☀</span></button>
 </div></header>
 <main id="main">
 <header class="shell intro"><div class="kicker">A little context</div><h1 class="page-title">Curiosity is the common thread.</h1><p class="lede">I’m interested in how things work, how they can work better, and what happens when you follow an idea far enough.</p></header>
