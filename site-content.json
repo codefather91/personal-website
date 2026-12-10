@@ -2,11 +2,14 @@
   "site_name": "Kanav",
   "tagline": "Curious by nature. Building by choice.",
   "palette": {
-    "signature_blue": "#3970B4",
-    "ink": "#1E2A3A",
-    "ivory": "#F7F4EE",
+    "horizon_blue": "#3970B4",
+    "canyon_red": "#C8202F",
+    "deep_canyon": "#A6192E",
+    "canyon_coral": "#E45B57",
+    "midnight_ink": "#1E2A3A",
+    "warm_ivory": "#F7F4EE",
     "linen": "#E6DFD5",
-    "stone": "#B3ABA1",
+    "dusty_sand": "#B3ABA1",
     "sage": "#6F7F68",
     "espresso": "#4A342A"
   },

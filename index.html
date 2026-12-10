@@ -4,8 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Home · Kanav</title>
 <meta name="description" content="A personal website about data, technology, independent projects, coffee, motorcycles and ideas.">
-<meta name="theme-color" content="#010710">
-<script>try{const theme=localStorage.getItem("kanav-theme")==="light"?"light":"dark";document.documentElement.dataset.theme=theme;document.querySelector("meta[name=theme-color]").content=theme==="dark"?"#010710":"#F4EFEA"}catch{document.documentElement.dataset.theme="dark"}</script>
+<meta name="theme-color" content="#111820">
+<script>try{const theme=localStorage.getItem("kanav-theme")==="light"?"light":"dark";document.documentElement.dataset.theme=theme;document.querySelector("meta[name=theme-color]").content=theme==="dark"?"#111820":"#F7F4EE"}catch{document.documentElement.dataset.theme="dark"}</script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
@@ -14,8 +14,8 @@
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="shell nav-wrap">
 <a class="wordmark" href="/">Kanav<span>.</span></a>
-<button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
-<nav class="nav" aria-label="Primary navigation"><a href="/" aria-current="page">Home</a><a href="/about/" >About</a><a href="/work/" >Work</a><a href="/life/" >Life</a><a href="/writing/" >Writing</a><a href="/resume/" >Resume</a><a href="/contact/" >Contact</a></nav>
+<button class="menu-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+<nav class="nav" id="primary-navigation" aria-label="Primary navigation"><a href="/" aria-current="page">Home</a><a href="/about/" >About</a><a href="/work/" >Work</a><a href="/life/" >Life</a><a href="/writing/" >Writing</a><a href="/resume/" >Resume</a><a href="/contact/" >Contact</a></nav>
 <button class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true"><span class="theme-icon" aria-hidden="true">☀</span></button>
 </div></header>
 <main id="main">
@@ -25,9 +25,9 @@
 <div class="hero-actions"><a class="button" href="/work/">Explore my work</a><a class="text-link" href="/about/">A little about me ↗</a></div></div>
 <div class="hero-art" role="img" aria-label="Kanav with his motorcycle outdoors"><span class="art-caption">The Modern Connoisseur · Bengaluru</span></div>
 </section>
-<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">The different threads</div><h2>More than a job title.</h2></div><p>A place for the work I do, the things I make, and the interests I keep returning to.</p></div><div class="grid grid-3"><a class="tile" href="/work/"><span class="number">01</span><div><h3>Work</h3><p>Professional experience, independent projects and the tools I build.</p></div><span class="more">Explore ↗</span></a><a class="tile" href="/life/"><span class="number">02</span><div><h3>Life</h3><p>Coffee, rides and the small rituals in between.</p></div><span class="more">Explore ↗</span></a><a class="tile" href="/writing/"><span class="number">03</span><div><h3>Writing</h3><p>Notes, ideas and things worth documenting.</p></div><span class="more">Explore ↗</span></a></div></div></section>
-<section class="section"><div class="shell"><div class="feature"><h2>Currently exploring</h2><div class="feature-copy"><p>Building a thoughtful personal archive at the intersection of data, technology and everyday curiosity.</p><p>On the personal side: specialty coffee, brewing experiments, motorcycles and photography.</p><a class="text-link" href="/life/">Explore life outside work ↗</a></div></div></div></section>
-<section class="section"><div class="shell"><div class="callout"><div><div class="eyebrow">Have something in mind?</div><h2>Good conversations<br>start somewhere.</h2><p>For professional conversations, collaborations or a simple hello.</p></div><a class="text-link" href="/contact/">Get in touch ↗</a></div></div></section>
+<section class="section home-pillars"><div class="shell"><div class="section-head"><div><div class="eyebrow">The different threads</div><h2>More than a job title.</h2></div><p>A place for the work I do, the things I make, and the interests I keep returning to.</p></div><div class="grid grid-3"><a class="tile" href="/work/"><span class="number">01</span><div><h3>Work</h3><p>Professional experience, independent projects and the tools I build.</p></div><span class="more">Explore ↗</span></a><a class="tile" href="/life/"><span class="number">02</span><div><h3>Life</h3><p>Coffee, rides and the small rituals in between.</p></div><span class="more">Explore ↗</span></a><a class="tile" href="/writing/"><span class="number">03</span><div><h3>Writing</h3><p>Notes, ideas and things worth documenting.</p></div><span class="more">Explore ↗</span></a></div></div></section>
+<section class="section home-note"><div class="shell"><div class="feature"><h2>Currently exploring</h2><div class="feature-copy"><p>Building a thoughtful personal archive at the intersection of data, technology and everyday curiosity.</p><p>On the personal side: specialty coffee, brewing experiments, motorcycles and photography.</p><a class="text-link" href="/life/">Explore life outside work ↗</a></div></div></div></section>
+<section class="section home-contact"><div class="shell"><div class="callout"><div><div class="eyebrow">Have something in mind?</div><h2>Good conversations<br>start somewhere.</h2><p>For professional conversations, collaborations or a simple hello.</p></div><a class="text-link" href="/contact/">Get in touch ↗</a></div></div></section>
 
 </main>
 <footer class="site-footer"><div class="shell footer-inner"><span>© <span id="year">2026</span> Kanav · Made with curiosity</span><div class="footer-links"><a href="/writing/">Archive</a><a href="/contact/">Get in touch</a></div></div></footer>
