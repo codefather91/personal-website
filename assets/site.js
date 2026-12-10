@@ -8,7 +8,7 @@
       themeButton.setAttribute('aria-pressed', String(isDark));
       themeButton.setAttribute('aria-label', `Switch to ${isDark ? 'light' : 'dark'} mode`);
       themeButton.querySelector('.theme-icon').textContent = isDark ? '☀' : '☾';
-      if (themeMeta) themeMeta.content = isDark ? '#010710' : '#F4EFEA';
+      if (themeMeta) themeMeta.content = isDark ? '#111820' : '#F7F4EE';
       if (persist) {
         try { localStorage.setItem('kanav-theme', isDark ? 'dark' : 'light'); } catch {}
       }

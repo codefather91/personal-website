@@ -1,15 +1,13 @@
 /* Tokens */
 :root{
-  --ink-black:#0C121A;--copper:#AF7546;--ink-black-2:#010710;--powder-blue:#9FC3E9;--blue-grey:#6C95C7;--shadow-grey:#2F272E;--desert-sand:#D8BFAB;--blue:var(--copper);--ink:var(--ink-black);--ivory:#F4EFEA;--linen:#E8F0F7;--on-accent:var(--ink-black-2);
-  --stone:var(--blue-grey);--sage:var(--blue-grey);--espresso:var(--shadow-grey);--muted:var(--shadow-grey);
-  --font-head:"Fraunces",Georgia,serif;
-  --font-body:"Inter","Helvetica Neue",Arial,sans-serif;
+  --horizon-blue:#3970B4;--canyon-red:#C8202F;--deep-canyon:#A6192E;--canyon-coral:#E45B57;--midnight-ink:#1E2A3A;--warm-ivory:#F7F4EE;--linen:#E6DFD5;--dusty-sand:#B3ABA1;--sage:#6F7F68;--espresso:#4A342A;--blue:var(--horizon-blue);--ink:var(--midnight-ink);--ivory:var(--warm-ivory);--on-accent:var(--warm-ivory);
+  --stone:var(--dusty-sand);--muted:#4F5967;
+  --font-head:"Cormorant Garamond",Georgia,serif;--font-label:"Montserrat",Arial,sans-serif;--font-body:"Inter","Helvetica Neue",Arial,sans-serif;
   --pad:clamp(20px,5vw,64px);--max:1200px;--radius:4px;
 }
 
 [data-theme="dark"]{
-  color-scheme:dark;--ink:var(--desert-sand);--ivory:var(--ink-black-2);--linen:var(--ink-black);
-  --stone:var(--blue-grey);--sage:var(--ink-black);--espresso:var(--desert-sand);--muted:var(--powder-blue);--on-accent:var(--ink-black-2);
+  color-scheme:dark;--horizon-blue:#6F9FE0;--canyon-red:#F27B83;--deep-canyon:#D54B5A;--canyon-coral:#FF8A84;--midnight-ink:#F3F0E9;--warm-ivory:#111820;--linen:#1B2632;--dusty-sand:#34414D;--sage:#6F7F68;--espresso:#C0C5CA;--ink:var(--midnight-ink);--ivory:var(--warm-ivory);--on-accent:#111820;--stone:var(--dusty-sand);--muted:#A6AFB8;
 }
 
 /* Base */

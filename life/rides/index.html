@@ -4,8 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rides · Kanav</title>
 <meta name="description" content="A place for ride journals, routes and the gear that earns its place.">
-<meta name="theme-color" content="#010710">
-<script>try{const theme=localStorage.getItem("kanav-theme")==="light"?"light":"dark";document.documentElement.dataset.theme=theme;document.querySelector("meta[name=theme-color]").content=theme==="dark"?"#010710":"#F4EFEA"}catch{document.documentElement.dataset.theme="dark"}</script>
+<meta name="theme-color" content="#111820">
+<script>try{const theme=localStorage.getItem("kanav-theme")==="light"?"light":"dark";document.documentElement.dataset.theme=theme;document.querySelector("meta[name=theme-color]").content=theme==="dark"?"#111820":"#F7F4EE"}catch{document.documentElement.dataset.theme="dark"}</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="../../assets/site.css">
@@ -14,8 +14,8 @@
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="shell nav-wrap">
 <a class="wordmark" href="/">Kanav<span>.</span></a>
-<button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
-<nav class="nav" aria-label="Primary navigation"><a href="/" >Home</a><a href="/about/" >About</a><a href="/work/" >Work</a><a href="/life/" aria-current="page">Life</a><a href="/writing/" >Writing</a><a href="/resume/" >Resume</a><a href="/contact/" >Contact</a></nav>
+<button class="menu-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+<nav class="nav" id="primary-navigation" aria-label="Primary navigation"><a href="/" >Home</a><a href="/about/" >About</a><a href="/work/" >Work</a><a href="/life/" aria-current="location">Life</a><a href="/writing/" >Writing</a><a href="/resume/" >Resume</a><a href="/contact/" >Contact</a></nav>
 <button class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true"><span class="theme-icon" aria-hidden="true">☀</span></button>
 </div></header>
 <main id="main">
